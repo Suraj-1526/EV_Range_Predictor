@@ -49,3 +49,7 @@ Run all cells in order. The notebook includes:
 - Model training and evaluation for all 9 models
 - Modular `run_pipeline()` function
 - Interactive widget for custom EV range prediction
+
+## License
+
+MIT, see [LICENSE](LICENSE).
